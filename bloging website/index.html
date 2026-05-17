@@ -1,0 +1,4305 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1975629677209831"
+     crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pro Blog Hub</title>
+
+<meta name="description" content="Learn blogging, AI tools, freelancing and online earning.">
+<meta name="keywords" content="AI tools, ChatGPT, freelancing, SEO, online earning, blogging, productivity">
+
+<style>
+.miniBox{
+background:#111;
+padding:25px;
+border-radius:20px;
+text-align:center;
+cursor:pointer;
+transition:0.3s;
+border:1px solid #333;
+font-size:45px;
+color:#00ffcc;
+}
+
+.miniBox:hover{
+transform:translateY(-5px);
+background:#1c1c1c;
+}
+
+.miniBox h3{
+margin-top:10px;
+font-size:22px;
+color:white;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(135deg,#07111f,#0f172a,#112240);
+color:white;
+min-height:100vh;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 25px;
+background:rgba(15,23,42,0.75);
+backdrop-filter:blur(12px);
+position:sticky;
+top:0;
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:18px;
+font-size:15px;
+}
+
+.hero{
+text-align:center;
+padding:90px 20px;
+background:linear-gradient(135deg,#0f172a,#112240,#0b2942);
+}
+
+.hero h1{
+font-size:58px;
+color:#67e8f9;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:850px;
+margin:auto;
+color:#ccc;
+font-size:20px;
+line-height:36px;
+}
+
+.heroBtns{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.miniBox{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+padding:22px;
+border-radius:22px;
+width:220px;
+cursor:pointer;
+transition:0.35s;
+backdrop-filter:blur(10px);
+box-shadow:0 0 20px rgba(0,0,0,0.25);
+}
+
+.miniBox:hover{
+transform:translateY(-6px);
+border-color:#38bdf8;
+}
+
+.miniBox h3{
+margin-top:10px;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:25px;
+}
+
+.search{
+width:100%;
+padding:16px;
+border:none;
+border-radius:16px;
+background:rgba(255,255,255,0.05);
+color:white;
+margin-bottom:30px;
+font-size:16px;
+border:1px solid rgba(255,255,255,0.08);
+outline:none;
+}
+
+.card{
+background:rgba(15,23,42,0.55);
+padding:25px;
+border-radius:22px;
+margin-bottom:25px;
+border:1px solid rgba(255,255,255,0.08);
+transition:0.4s;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#38bdf8;
+}
+
+.card h2{
+color:#67e8f9;
+margin-bottom:15px;
+}
+
+.card p{
+color:#ccc;
+line-height:32px;
+}
+
+button{
+padding:13px 22px;
+background:linear-gradient(45deg,#0ea5e9,#06b6d4);
+border:none;
+border-radius:14px;
+color:white;
+cursor:pointer;
+margin-top:18px;
+font-size:15px;
+font-weight:bold;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+#fullPost{
+display:none;
+padding:40px 20px;
+max-width:950px;
+margin:auto;
+}
+
+#fullTitle{
+font-size:45px;
+color:#67e8f9;
+margin-bottom:25px;
+}
+
+#fullContent{
+font-size:19px;
+line-height:38px;
+color:#ddd;
+white-space:pre-line;
+}
+
+.page{
+display:none;
+}
+
+.active{
+display:block;
+}
+
+footer{
+margin-top:50px;
+padding:30px;
+text-align:center;
+color:#888;
+border-top:1px solid rgba(255,255,255,0.08);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+
+
+.miniBox{
+width:100%;
+max-width:320px;
+}
+
+button{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Pro Blog Hub</div>
+
+<div>
+<a href="#" onclick="goHome()">Home</a>
+<a href="#" onclick="showPage('about')">About</a>
+<a href="#" onclick="showPage('contact')">Contact</a>
+<a href="#" onclick="showPage('privacy')">Privacy</a>
+</div>
+</nav>
+
+<div class="hero">
+
+<h1>🚀 Pro Blog Hub</h1>
+
+<p>
+Learn Blogging, AI Tools, SEO, Freelancing and Online Earning with modern guides.
+</p>
+
+<div class="heroBtns">
+
+<div class="miniBox" onclick="goHome()">
+📚
+<h3>Explore Articles</h3>
+</div>
+
+<div class="miniBox" onclick="showToolsPage()">
+🛠️
+<h3>Free Tools</h3>
+</div>
+
+<div class="miniBox" onclick="showExtraTools()">
+⚡
+<h3>Extra AI Tools</h3>
+</div>
+<div class="miniBox" onclick="showAITools()">
+🤖
+<h3>Top AI Tools</h3>
+</div>
+<div class="miniBox" onclick="showGamesPage()">
+🎮
+<h3>Online Games</h3>
+</div>
+
+<div class="miniBox" onclick="showMoviesPage()">
+🎬
+<h3>Movies & Anime</h3>
+</div>
+<div class="miniBox" onclick="showQuizPage()">
+🎯
+<h3>Viral Quizzes</h3>
+</div>
+<div class="miniBox" onclick="showJobsPage()">
+💼
+<h3>Latest Pakistan Jobs</h3>
+</div>
+<div class="miniBox" onclick="showMobilesPage()">
+📱
+<h3>Mobile Prices</h3>
+</div>
+<div class="miniBox" onclick="showPage('about')">
+ℹ️
+<h3>About Website</h3>
+</div>
+
+</div>
+
+</div>
+
+<div class="container active" id="homePage">
+
+<input
+class="search"
+id="search"
+placeholder="Search articles..."
+onkeyup="searchPosts()"
+
+>
+
+<div id="posts"></div>
+
+
+
+</div>
+<section class="container" id="aiToolsSection" style="display:none;">
+
+<div class="card">
+
+<h2>🔥 Top AI Tools 2026</h2>
+
+<p>
+Most searched AI tools used by millions daily.
+</p>
+
+<div style="
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:25px;
+">
+
+<div class="card">
+<h3>ChatGPT AI</h3>
+<p>Smart AI assistant for study, coding and productivity.</p>
+
+<a href="https://chat.openai.com" target="_blank">
+<button>Open ChatGPT</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Canva AI</h3>
+<p>Create thumbnails, presentations and graphics instantly.</p>
+
+<a href="https://www.canva.com" target="_blank">
+<button>Open Canva AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Gemini AI</h3>
+<p>Google AI assistant for research and learning.</p>
+
+<a href="https://gemini.google.com" target="_blank">
+<button>Open Gemini</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Leonardo AI</h3>
+<p>Generate stunning AI images and artwork.</p>
+
+<a href="https://leonardo.ai" target="_blank">
+<button>Open Leonardo AI</button>
+</a>
+</div>
+<div class="card">
+<h3>Claude AI</h3>
+<p>Advanced AI assistant for writing and coding tasks.</p>
+<a href="https://claude.ai" target="_blank">
+<button>Open Claude AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Perplexity AI</h3>
+<p>AI search engine for fast research and answers.</p>
+<a href="https://www.perplexity.ai" target="_blank">
+<button>Open Perplexity AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Midjourney AI</h3>
+<p>Create professional AI generated artwork and images.</p>
+<a href="https://www.midjourney.com" target="_blank">
+<button>Open Midjourney AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Runway ML</h3>
+<p>AI video editing and generation platform.</p>
+<a href="https://runwayml.com" target="_blank">
+<button>Open Runway ML</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Poe AI</h3>
+<p>Access multiple AI chatbots in one platform.</p>
+<a href="https://poe.com" target="_blank">
+<button>Open Poe AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Copy AI</h3>
+<p>Generate marketing and business content quickly.</p>
+<a href="https://www.copy.ai" target="_blank">
+<button>Open Copy AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Jasper AI</h3>
+<p>AI writing assistant for blogs and marketing.</p>
+<a href="https://www.jasper.ai" target="_blank">
+<button>Open Jasper AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>DeepSeek AI</h3>
+<p>Powerful AI chatbot for coding and research.</p>
+<a href="https://www.deepseek.com" target="_blank">
+<button>Open DeepSeek AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Notion AI</h3>
+<p>AI productivity assistant for notes and planning.</p>
+<a href="https://www.notion.so/product/ai" target="_blank">
+<button>Open Notion AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Grammarly AI</h3>
+<p>Improve grammar and writing instantly.</p>
+<a href="https://www.grammarly.com" target="_blank">
+<button>Open Grammarly AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Character AI</h3>
+<p>Chat with realistic AI personalities online.</p>
+<a href="https://character.ai" target="_blank">
+<button>Open Character AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>ElevenLabs AI</h3>
+<p>Create realistic AI voices and narration.</p>
+<a href="https://elevenlabs.io" target="_blank">
+<button>Open ElevenLabs AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>HeyGen AI</h3>
+<p>Create AI avatar videos in minutes.</p>
+<a href="https://www.heygen.com" target="_blank">
+<button>Open HeyGen AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Synthesia AI</h3>
+<p>Create professional AI videos with avatars.</p>
+<a href="https://www.synthesia.io" target="_blank">
+<button>Open Synthesia AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>CapCut AI</h3>
+<p>AI powered video editing for creators.</p>
+<a href="https://www.capcut.com" target="_blank">
+<button>Open CapCut AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Remove.bg</h3>
+<p>Remove image backgrounds instantly using AI.</p>
+<a href="https://www.remove.bg" target="_blank">
+<button>Open Remove.bg</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Cleanup Pictures</h3>
+<p>Remove unwanted objects from images easily.</p>
+<a href="https://cleanup.pictures" target="_blank">
+<button>Open Cleanup Pictures</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Tome AI</h3>
+<p>Create AI powered presentations automatically.</p>
+<a href="https://tome.app" target="_blank">
+<button>Open Tome AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Beautiful AI</h3>
+<p>Design smart presentations with AI assistance.</p>
+<a href="https://www.beautiful.ai" target="_blank">
+<button>Open Beautiful AI</button>
+</a>
+</div>
+
+<div class="card">
+<h3>Durable AI</h3>
+<p>Create websites instantly with artificial intelligence.</p>
+<a href="https://durable.co" target="_blank">
+<button>Open Durable AI</button>
+</a>
+</div>
+</div>
+
+<button onclick="goHome()">Back To Home</button>
+
+</div>
+
+</section>
+<div id="fullPost">
+<h1 id="fullTitle"></h1>
+<p id="fullContent"></p>
+</div>
+
+<div class="container page" id="about">
+<div class="card">
+<h2>About Us</h2>
+<p>
+Pro Blog Hub shares useful content about AI, blogging, freelancing and online earning.
+</p>
+</div>
+</div>
+
+<div class="container page" id="contact">
+<div class="card">
+<h2>Contact</h2>
+<p>Email: support@probloghub.com</p>
+</div>
+</div>
+<div class="container page" id="privacy">
+
+<div class="card">
+
+<h2>Privacy Policy</h2>
+
+<p>
+
+Pro Blog Hub respects your privacy.
+
+We may collect basic information such as browser type, device information and website usage analytics to improve user experience.
+
+Our website may use:
+<br><br>
+
+• Cookies  
+• Google Analytics  
+• Google AdSense ads  
+
+We do not sell personal user data.
+
+Third-party services like Google may use cookies to display relevant advertisements.
+
+By using this website, you agree to our privacy policy and terms.
+
+</p>
+
+<button onclick="goHome()">Back To Home</button>
+
+</div>
+
+</div>
+<div id="toolsPage" style="display:none;padding:40px;">
+
+<h1 style="text-align:center;font-size:48px;margin-bottom:30px;">
+Free Online Tools
+</h1>
+
+<div class="card">
+<h2>BMI Calculator</h2>
+<input type="number" id="weight" placeholder="Weight KG" class="search">
+<input type="number" id="height" placeholder="Height CM" class="search">
+<button onclick="calculateBMI()">Calculate BMI</button>
+<p id="bmiResult"></p>
+</div>
+
+<div class="card">
+<h2>Age Calculator</h2>
+<input type="date" id="birthDate" class="search">
+<button onclick="calculateAge()">Calculate Age</button>
+<p id="ageResult"></p>
+</div>
+
+<div class="card">
+<h2>Password Generator</h2>
+<button onclick="generatePassword()">Generate Password</button>
+<p id="passwordResult"></p>
+</div>
+
+<div class="card">
+<h2>Word Counter</h2>
+<textarea id="wordInput" class="search" style="height:150px;" placeholder="Write text here..."></textarea>
+<button onclick="countWords()">Count Words</button>
+<p id="wordResult"></p>
+</div>
+
+<button onclick="goHome()">Back To Home</button>
+
+</div>
+
+<div id="extraToolsPage" style="display:none;padding:40px;">
+
+<h1 style="text-align:center;font-size:48px;margin-bottom:30px;">
+Extra AI Tools
+</h1>
+
+<div class="card">
+<h2>QR Code Generator</h2>
+<input type="text" id="qrText" class="search" placeholder="Enter text or URL">
+<button onclick="generateQR()">Generate QR Code</button>
+<div style="text-align:center;margin-top:20px;">
+<img id="qrImage" style="max-width:250px;border-radius:20px;display:none;">
+</div>
+</div>
+
+<div class="card">
+<h2>Typing Speed Test</h2>
+<p>Artificial intelligence is changing the future of technology.</p>
+<textarea id="typingInput" class="search" style="height:150px;" placeholder="Start typing..."></textarea>
+<button onclick="checkTypingSpeed()">Check Speed</button>
+<p id="typingResult"></p>
+</div>
+
+<div class="card">
+<h2>Currency Converter</h2>
+<input type="number" id="usdAmount" class="search" placeholder="Enter USD">
+<button onclick="convertCurrency()">Convert To PKR</button>
+<p id="currencyResult"></p>
+</div>
+
+<button onclick="goHome()">Back To Home</button>
+
+</div>
+<div id="gamesPage" style="display:none;padding:40px;">
+
+<h1 style="text-align:center;font-size:48px;margin-bottom:30px;">
+🎮 Online Games
+</h1>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;">
+
+<div class="card">
+<h2>🎯 Tic Tac Toe</h2>
+<p>Classic tic tac toe game.</p>
+<button onclick="window.open('https://playtictactoe.org/')">
+Play Now
+</button>
+</div>
+
+<div class="card">
+<h2>♟️ Chess</h2>
+<p>Play chess online.</p>
+<button onclick="window.open('https://www.chess.com/play/computer')">
+Play Now
+</button>
+</div>
+
+<div class="card">
+<h2>🧩 Puzzle Game</h2>
+<p>Fun puzzle challenge.</p>
+<button onclick="window.open('https://www.jigsawplanet.com/')">
+Play Now
+</button>
+</div>
+
+<div class="card">
+<h2>⚽ Football Game</h2>
+<p>Online football game.</p>
+<button onclick="window.open('https://poki.com/en/g/soccer-skills-world-cup')">
+Play Now
+</button>
+</div>
+
+<div class="card">
+<h2>🚗 Racing Game</h2>
+<p>Fast racing action.</p>
+<button onclick="window.open('https://poki.com/en/g/madalin-stunt-cars-2')">
+Play Now
+</button>
+</div>
+
+<div class="card">
+<h2>🏀 Basketball Game</h2>
+<p>Basketball shooting fun.</p>
+<button onclick="window.open('https://poki.com/en/g/basketball-stars')">
+Play Now
+</button>
+</div>
+
+</div>
+
+<br>
+
+<button onclick="goHome()">Back To Home</button>
+
+</div>
+<div id="aiGeneratorPage" style="display:none;padding:40px;">
+
+<h1 style="text-align:center;font-size:48px;margin-bottom:30px;">
+🤖 AI Generators
+</h1>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;">
+
+<div class="card">
+<h2>YouTube Title Generator</h2>
+
+<input type="text" id="ytTopic" class="search" placeholder="Enter video topic">
+
+<button onclick="generateYTTitle()">Generate Title</button>
+
+<p id="ytResult"></p>
+</div>
+
+
+<div class="card">
+<h2>Instagram Caption Generator</h2>
+
+<input type="text" id="instaTopic" class="search" placeholder="Enter topic">
+
+<button onclick="generateCaption()">Generate Caption</button>
+
+<p id="captionResult"></p>
+</div>
+
+
+<div class="card">
+<h2>TikTok Bio Generator</h2>
+
+<input type="text" id="bioTopic" class="search" placeholder="Enter niche">
+
+<button onclick="generateBio()">Generate Bio</button>
+
+<p id="bioResult"></p>
+</div>
+
+
+<div class="card">
+<h2>AI Hashtag Generator</h2>
+
+<input type="text" id="hashtagTopic" class="search" placeholder="Enter keyword">
+
+<button onclick="generateHashtags()">Generate Hashtags</button>
+
+<p id="hashtagResult"></p>
+</div>
+
+
+<div class="card">
+<h2>Business Name Generator</h2>
+
+<input type="text" id="businessTopic" class="search" placeholder="Enter business type">
+
+<button onclick="generateBusinessName()">Generate Names</button>
+
+<p id="businessResult"></p>
+</div>
+<div class="card">
+
+<h2>YouTube Title Generator</h2>
+
+<input
+type="text"
+id="youtubeTopic"
+class="search"
+placeholder="Enter video topic">
+
+<button onclick="generateTitle()">
+Generate Title
+</button>
+
+<p id="titleResult"></p>
+
+</div>
+<div class="card">
+
+<h2>Instagram Caption Generator</h2>
+
+<input
+type="text"
+id="captionInput"
+class="search"
+placeholder="Enter keyword">
+
+<button onclick="generateCaption()">
+Generate Caption
+</button>
+
+<p id="captionResult"></p>
+
+</div>
+<div class="card">
+
+<h2>TikTok Bio Generator</h2>
+
+<input
+type="text"
+id="bioInput"
+class="search"
+placeholder="Enter niche">
+
+<button onclick="generateBio()">
+Generate Bio
+</button>
+
+<p id="bioResult"></p>
+
+</div>
+<div class="card">
+
+<h2>AI Hashtag Generator</h2>
+
+<input
+type="text"
+id="hashtagInput"
+class="search"
+placeholder="Enter keyword">
+
+<button onclick="generateHashtags()">
+Generate Hashtags
+</button>
+
+<p id="hashtagResult"></p>
+
+</div>
+<div class="card">
+
+<h2>Business Name Generator</h2>
+
+<input
+type="text"
+id="businessInput"
+class="search"
+placeholder="Enter business keyword">
+
+<button onclick="generateBusinessNames()">
+Generate Names
+</button>
+
+<p id="businessResult"></p>
+
+</div>
+
+
+</div>
+
+<br>
+
+<button onclick="goHome()">Back To Home</button>
+
+</div>
+<div id="moviesPage" style="display:none;padding:40px;">
+
+<h1 style="text-align:center;font-size:48px;margin-bottom:30px;">
+🎬 Movies & Anime
+</h1>
+
+<div style="
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+">
+
+<div class="card">
+<h2>🔥 Top Netflix Movies</h2>
+<p>Watch trending Netflix movies worldwide.</p>
+<button onclick="window.open('https://www.netflix.com','_blank')">
+Explore
+</button>
+</div>
+
+<div class="card">
+<h2>🎌 Best Anime Series</h2>
+<p>Popular anime loved by millions.</p>
+<button onclick="window.open('https://myanimelist.net/topanime.php','_blank')">
+Watch List
+</button>
+</div>
+
+<div class="card">
+<h2>🦸 New Marvel Movies</h2>
+<p>Latest Marvel action movies and updates.</p>
+<button onclick="window.open('https://www.marvel.com/movies','_blank')">
+Open Marvel
+</button>
+</div>
+
+<div class="card">
+<h2>🇰🇷 Korean Dramas</h2>
+<p>Best Korean drama collections.</p>
+<button onclick="window.open('https://www.viki.com','_blank')">
+Open K-Drama
+</button>
+</div>
+
+<div class="card">
+<h2>🎥 Action Movies</h2>
+<p>Top action and adventure films.</p>
+<button onclick="window.open('https://www.imdb.com/chart/top/','_blank')">
+View Movies
+</button>
+</div>
+
+<div class="card">
+<h2>😂 Comedy Movies</h2>
+<p>Funny and entertaining movies.</p>
+<button onclick="window.open('https://www.imdb.com/search/title/?genres=comedy','_blank')">
+Open Comedy
+</button>
+</div>
+
+<div class="card">
+<h2>👻 Horror Movies</h2>
+<p>Scary horror movie collection.</p>
+<button onclick="window.open('https://www.imdb.com/search/title/?genres=horror','_blank')">
+Open Horror
+</button>
+</div>
+
+<div class="card">
+<h2>🚀 Sci-Fi Movies</h2>
+<p>Science fiction and futuristic films.</p>
+<button onclick="window.open('https://www.imdb.com/search/title/?genres=sci-fi','_blank')">
+Open Sci-Fi
+</button>
+</div>
+
+</div>
+
+<button onclick="goHome()">Back To Home</button>
+
+</div>
+<div id="quizPage" style="display:none;padding:40px;">
+
+<h1 style="text-align:center;font-size:48px;margin-bottom:30px;">
+🎯 Viral Quizzes
+</h1>
+
+<div style="
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+">
+
+<div class="card">
+<h2>🧠 IQ Test</h2>
+<p>Test your intelligence level.</p>
+<button onclick="window.open('https://www.arealme.com/iq/en/','_blank')">
+Start Quiz
+</button>
+</div>
+
+<div class="card">
+<h2>🚗 Car Quiz</h2>
+<p>Guess famous cars and brands.</p>
+<button onclick="window.open('https://www.sporcle.com/games/g/carlogos','_blank')">
+Play Now
+</button>
+</div>
+
+<div class="card">
+<h2>🎌 Anime Quiz</h2>
+<p>Guess anime characters and series.</p>
+<button onclick="window.open('https://www.sporcle.com/games/tags/anime','_blank')">
+Start Anime Quiz
+</button>
+</div>
+
+<div class="card">
+<h2>🇵🇰 Pakistan Quiz</h2>
+<p>Test your Pakistan knowledge.</p>
+<button onclick="window.open('https://www.funtrivia.com/quizzes/world/asia/pakistan.html','_blank')">
+Play Quiz
+</button>
+</div>
+
+<div class="card">
+<h2>🏆 Logo Quiz</h2>
+<p>Guess popular company logos.</p>
+<button onclick="window.open('https://www.sporcle.com/games/g/logos','_blank')">
+Start Logo Quiz
+</button>
+</div>
+
+<div class="card">
+<h2>🎮 Gaming Quiz</h2>
+<p>Quiz for gamers and streamers.</p>
+<button onclick="window.open('https://www.sporcle.com/games/tags/gaming','_blank')">
+Play Gaming Quiz
+</button>
+</div>
+
+</div>
+
+<button onclick="goHome()">Back To Home</button>
+
+</div>
+<div id="jobsPage" style="display:none;padding:40px;">
+
+<h1 style="text-align:center;font-size:48px;margin-bottom:40px;">
+💼 Latest Pakistan Jobs
+</h1>
+
+<div style="
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+">
+
+<div class="card"><h2>Punjab Police Jobs</h2><button onclick="openJob('https://punjabpolice.gov.pk/recruitment')">View Jobs</button></div>
+
+<div class="card"><h2>Pak Army Jobs</h2><button onclick="openJob('https://joinpakarmy.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>Pakistan Navy Jobs</h2><button onclick="openJob('https://www.joinpaknavy.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>Pakistan Air Force Jobs</h2><button onclick="openJob('https://joinpaf.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>FPSC Jobs</h2><button onclick="openJob('https://www.fpsc.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>PPSC Jobs</h2><button onclick="openJob('https://www.ppsc.gop.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>Sindh Police Jobs</h2><button onclick="openJob('https://www.sindhpolice.gov.pk/careers')">View Jobs</button></div>
+
+<div class="card"><h2>WAPDA Jobs</h2><button onclick="openJob('https://www.wapda.gov.pk/careers')">View Jobs</button></div>
+
+<div class="card"><h2>NADRA Jobs</h2><button onclick="openJob('https://careers.nadra.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>Railway Jobs</h2><button onclick="openJob('https://www.pakrail.gov.pk/Career.aspx')">View Jobs</button></div>
+
+<div class="card"><h2>HEC Jobs</h2><button onclick="openJob('https://careers.hec.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>FIA Jobs</h2><button onclick="openJob('https://recruitment.fia.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>Atomic Energy Jobs</h2><button onclick="openJob('https://202.83.172.179/home/')">View Jobs</button></div>
+
+<div class="card"><h2>PTCL Jobs</h2><button onclick="openJob('https://ptcl.com.pk/Home/PageDetail?ItemId=439&linkId=951')">View Jobs</button></div>
+
+<div class="card"><h2>UBL Jobs</h2><button onclick="openJob('https://www.ubldigital.com/Careers')">View Jobs</button></div>
+
+<div class="card"><h2>HBL Jobs</h2><button onclick="openJob('https://www.hblpeople.com/')">View Jobs</button></div>
+
+<div class="card"><h2>Bank Alfalah Jobs</h2><button onclick="openJob('https://www.bankalfalah.com/careers/')">View Jobs</button></div>
+
+<div class="card"><h2>Jazz Jobs</h2><button onclick="openJob('https://jobs.jazz.com.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>Zong Jobs</h2><button onclick="openJob('https://www.zong.com.pk/careers')">View Jobs</button></div>
+
+<div class="card"><h2>Telenor Jobs</h2><button onclick="openJob('https://www.telenor.com/careers/')">View Jobs</button></div>
+
+<div class="card"><h2>Teaching Jobs</h2><button onclick="openJob('https://njp.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>Government Jobs</h2><button onclick="openJob('https://njp.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>Private Jobs</h2><button onclick="openJob('https://www.rozee.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>IT Jobs</h2><button onclick="openJob('https://www.mustakbil.com/jobs/pakistan/information-technology')">View Jobs</button></div>
+
+<div class="card"><h2>Graphic Design Jobs</h2><button onclick="openJob('https://www.freelancer.com/jobs/graphic-design/')">View Jobs</button></div>
+
+<div class="card"><h2>Freelancing Jobs</h2><button onclick="openJob('https://www.upwork.com/')">View Jobs</button></div>
+
+<div class="card"><h2>Data Entry Jobs</h2><button onclick="openJob('https://www.rozee.pk/job/jsearch/q/data-entry')">View Jobs</button></div>
+
+<div class="card"><h2>Hospital Jobs</h2><button onclick="openJob('https://njp.gov.pk/')">View Jobs</button></div>
+
+<div class="card"><h2>Lawyer Jobs</h2><button onclick="openJob('https://www.mustakbil.com/jobs/pakistan/legal')">View Jobs</button></div>
+
+<div class="card"><h2>Engineering Jobs</h2><button onclick="openJob('https://www.mustakbil.com/jobs/pakistan/engineering')">View Jobs</button></div>
+
+<div class="card"><h2>Call Center Jobs</h2><button onclick="openJob('https://www.rozee.pk/job/jsearch/q/call-center')">View Jobs</button></div>
+
+<div class="card"><h2>Online Jobs</h2><button onclick="openJob('https://www.fiverr.com/')">View Jobs</button></div>
+
+<div class="card"><h2>SEO Jobs</h2><button onclick="openJob('https://www.upwork.com/freelance-jobs/seo/')">View Jobs</button></div>
+
+<div class="card"><h2>Content Writing Jobs</h2><button onclick="openJob('https://www.upwork.com/freelance-jobs/content-writing/')">View Jobs</button></div>
+
+<div class="card"><h2>Web Developer Jobs</h2><button onclick="openJob('https://www.linkedin.com/jobs/web-developer-jobs/')">View Jobs</button></div>
+
+<div class="card"><h2>Android Developer Jobs</h2><button onclick="openJob('https://www.linkedin.com/jobs/android-developer-jobs/')">View Jobs</button></div>
+
+<div class="card"><h2>Cyber Security Jobs</h2><button onclick="openJob('https://www.linkedin.com/jobs/cyber-security-jobs/')">View Jobs</button></div>
+
+<div class="card"><h2>AI Jobs</h2><button onclick="openJob('https://www.linkedin.com/jobs/artificial-intelligence-jobs/')">View Jobs</button></div>
+
+<div class="card"><h2>Remote Jobs</h2><button onclick="openJob('https://remoteok.com/')">View Jobs</button></div>
+
+<div class="card"><h2>Internships</h2><button onclick="openJob('https://www.rozee.pk/internships')">View Jobs</button></div>
+
+</div>
+
+<button onclick="goHome()" style="margin-top:40px;">
+Back To Home
+</button>
+
+</div>
+<div id="mobilesPage" style="display:none;padding:40px;">
+
+<h1 style="text-align:center;font-size:48px;margin-bottom:40px;">
+📱 Mobile Prices & Specs
+</h1>
+
+<div style="
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+">
+
+<div class="card">
+<h2>iPhone Prices</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/apple_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Samsung Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/samsung_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Infinix Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/infinix_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Tecno Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/tecno_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Vivo Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/vivo_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Oppo Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/oppo_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Xiaomi Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/xiaomi_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Realme Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/realme_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Google Pixel</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/google_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>OnePlus Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/oneplus_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Motorola Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/motorola_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Nokia Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/nokia_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Huawei Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/huawei_mobiles_prices')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Latest PTA Taxes</h2>
+<button onclick="openMobileSite('https://www.phoneworld.com.pk/mobile-phone-taxes-in-pakistan/')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Best Phones Under 30000</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/price-range/30000-to-40000')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Best Phones Under 50000</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/price-range/50000-to-60000')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Gaming Phones</h2>
+<button onclick="openMobileSite('https://www.gsmarena.com/search.php3?sFreeText=gaming')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Camera Phones</h2>
+<button onclick="openMobileSite('https://www.gsmarena.com/results.php3?nCamPrimMin=50')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>Battery Phones</h2>
+<button onclick="openMobileSite('https://www.gsmarena.com/results.php3?nBatCapacityMin=5000')">
+View
+</button>
+</div>
+
+<div class="card">
+<h2>5G Mobiles</h2>
+<button onclick="openMobileSite('https://www.whatmobile.com.pk/5g-mobile-phones')">
+View
+</button>
+</div>
+
+</div>
+
+<button onclick="goHome()" style="margin-top:40px;">
+Back To Home
+</button>
+
+</div>
+<footer>
+<p>© 2026 Pro Blog Hub</p>
+</footer>
+
+<script>
+
+const posts = [
+
+{
+title:"Best AI Tools in 2026",
+content:`
+
+Best AI Tools in 2026
+
+Artificial Intelligence tools are becoming more powerful every year. In 2026, AI tools are helping students, freelancers, bloggers, YouTubers and businesses improve productivity and save time.
+
+AI technology is now used in:
+
+* Content writing
+* Graphic design
+* Coding
+* Research
+* Video editing
+* Automation
+
+Many beginners are starting online careers using AI tools because these platforms make difficult tasks easier and faster.
+
+1. ChatGPT
+
+ChatGPT is one of the most popular AI assistants in the world. It helps users:
+
+* Write articles
+* Generate ideas
+* Learn coding
+* Create business plans
+* Improve productivity
+
+Students use ChatGPT for homework and learning while freelancers use it for client projects.
+
+2. Canva AI
+
+Canva AI helps users create:
+
+* YouTube thumbnails
+* Presentations
+* Social media posts
+* Posters
+* Graphics
+
+Canva is beginner-friendly and widely used by content creators.
+
+3. Gemini AI
+
+Gemini AI is Google's AI assistant. It helps users:
+
+* Research information
+* Summarize content
+* Improve writing
+* Learn faster
+
+Gemini is useful for students and professionals.
+
+4. Leonardo AI
+
+Leonardo AI is a powerful AI image generator. It allows users to create:
+
+* AI artwork
+* Gaming assets
+* Creative illustrations
+* Thumbnails
+
+Designers and artists use Leonardo AI to improve creativity.
+
+Benefits of AI Tools
+
+AI tools offer many advantages:
+
+* Faster workflow
+* Better productivity
+* Time saving
+* Improved creativity
+* Easy automation
+
+AI tools also help beginners start online businesses and freelancing careers more easily.
+
+How AI Is Changing the Future
+
+AI technology is transforming digital work rapidly. Companies and creators now use AI daily to improve efficiency and reduce workload.
+
+In the future:
+
+* More businesses will use AI
+* Automation will increase
+* AI skills will become more important
+
+Conclusion
+
+AI tools in 2026 are helping millions of people work smarter and faster. Learning modern AI platforms like ChatGPT, Canva AI, Gemini and Leonardo AI can help students, freelancers and creators build successful online careers.
+
+`
+},
+
+{
+title:"How to Earn Money Online",
+content:`
+
+How to Earn Money Online
+
+Online earning has become one of the most popular opportunities in the digital world. Millions of people now use the internet to work from home and generate income online.
+
+Students, freelancers and business owners all use online platforms to earn money using digital skills and content creation.
+
+1. Freelancing
+
+Freelancing is one of the fastest ways to start earning online. Freelancers provide services to clients globally.
+
+Popular freelancing skills include:
+
+* Graphic design
+* Web development
+* Video editing
+* SEO
+* Content writing
+* AI content creation
+
+Platforms like Fiverr and Upwork help freelancers find clients worldwide.
+
+2. Blogging
+
+Blogging allows creators to publish articles online and earn money through:
+
+* Ads
+* Affiliate marketing
+* Sponsored content
+
+Bloggers who write useful SEO-friendly content can grow their websites over time.
+
+3. Affiliate Marketing
+
+Affiliate marketing helps creators earn commissions by promoting products online.
+
+When users purchase through affiliate links, creators receive a percentage of the sale.
+
+4. YouTube
+
+YouTube creators earn money through:
+
+* Ads
+* Sponsorships
+* Affiliate links
+* Memberships
+
+Consistency and quality videos help channels grow faster.
+
+5. Selling Digital Products
+
+Digital products include:
+
+* Ebooks
+* Templates
+* Online courses
+* Digital art
+
+Digital products can generate passive income for creators.
+
+Benefits of Online Earning
+
+* Flexible schedule
+* Work from home
+* Global opportunities
+* Unlimited growth potential
+
+Challenges
+
+Online success requires:
+
+* Consistency
+* Skill development
+* Patience
+* Hard work
+
+Conclusion
+
+Online earning opportunities continue growing in 2026. People who learn digital skills and stay consistent can build successful online careers and businesses.
+
+`
+},
+
+
+{
+title:"Best SEO Tips for Beginners",
+content:`
+
+Best SEO Tips for Beginners
+
+SEO stands for Search Engine Optimization. SEO is the process of improving a website so it can rank higher on Google and other search engines.
+
+Millions of websites compete online every day. Good SEO helps websites attract more visitors and increase visibility in search results.
+
+SEO is very important for:
+
+* Bloggers
+* Businesses
+* YouTubers
+* Freelancers
+* Online stores
+
+1. Use Quality Content
+
+Content is one of the most important parts of SEO. Google prefers websites that provide useful and original information.
+
+Good content should:
+
+* Be easy to read
+* Solve user problems
+* Use proper headings
+* Include useful keywords
+
+Quality articles improve ranking over time.
+
+2. Use Keywords Naturally
+
+Keywords are the words users search on Google.
+
+Example:
+
+* Best AI tools
+* Online earning tips
+* SEO for beginners
+
+Keywords should be added naturally in:
+
+* Titles
+* Headings
+* Paragraphs
+
+Avoid keyword stuffing because Google may reduce rankings.
+
+3. Improve Website Speed
+
+Fast websites provide a better user experience.
+
+Ways to improve speed:
+
+* Compress images
+* Use clean code
+* Avoid heavy files
+* Use fast hosting
+
+Google ranks fast-loading websites higher.
+
+4. Mobile-Friendly Design
+
+Most users browse websites using mobile phones.
+
+A responsive design:
+
+* Looks good on all devices
+* Improves user experience
+* Helps SEO rankings
+
+Mobile optimization is essential in modern SEO.
+
+5. Use Proper Headings
+
+Headings organize content and make articles easier to read.
+
+Examples:
+
+* H1 for main title
+* H2 for sections
+* H3 for sub-sections
+
+Search engines understand content better using headings.
+
+6. Add Internal Links
+
+Internal links connect pages within the same website.
+
+Benefits:
+
+* Better navigation
+* Improved SEO
+* Increased page views
+
+Internal linking helps Google understand website structure.
+
+7. Optimize Images
+
+Images should:
+
+* Load quickly
+* Use proper file names
+* Include alt text
+
+Optimized images improve website speed and SEO performance.
+
+8. Write SEO-Friendly Titles
+
+Titles should:
+
+* Include keywords
+* Be attractive
+* Clearly explain the topic
+
+Good titles increase click-through rates from Google search results.
+
+Benefits of SEO
+
+SEO provides:
+
+* Free organic traffic
+* Better Google rankings
+* Increased website visibility
+* Long-term growth
+
+Conclusion
+
+SEO is one of the most important skills for website growth in 2026. Beginners who learn SEO basics can improve website traffic, increase visibility and build successful online businesses over time.
+
+`
+},
+
+{
+title:"Top Free AI Websites",
+content:`
+
+Top Free AI Websites
+
+Artificial Intelligence websites are becoming extremely popular in 2026. Millions of people use AI platforms daily for writing, design, research, coding and productivity.
+
+Many AI tools are free and beginner-friendly. Students, freelancers and creators use these websites to improve efficiency and save time.
+
+1. ChatGPT
+
+ChatGPT is one of the most powerful AI assistants in the world.
+
+Users can:
+
+* Ask questions
+* Write articles
+* Learn coding
+* Generate ideas
+* Improve productivity
+
+ChatGPT is useful for students, bloggers and freelancers.
+
+2. Canva AI
+
+Canva AI helps users create:
+
+* Thumbnails
+* Posters
+* Presentations
+* Social media graphics
+* Marketing designs
+
+Canva is beginner-friendly and widely used by content creators.
+
+3. Gemini AI
+
+Gemini AI is Google's advanced AI assistant.
+
+It helps users:
+
+* Research topics
+* Summarize content
+* Improve writing
+* Learn faster
+
+Gemini is useful for education and productivity.
+
+4. Leonardo AI
+
+Leonardo AI is a popular AI image generator.
+
+Users create:
+
+* AI artwork
+* Gaming assets
+* Creative illustrations
+* YouTube thumbnails
+
+Designers and artists use Leonardo AI to improve creativity.
+
+5. Grammarly
+
+Grammarly is an AI writing assistant that improves:
+
+* Grammar
+* Spelling
+* Sentence structure
+* Writing clarity
+
+It is useful for students and professionals.
+
+6. Notion AI
+
+Notion AI helps users:
+
+* Organize tasks
+* Create notes
+* Improve workflow
+* Increase productivity
+
+Many freelancers and businesses use Notion AI daily.
+
+Benefits of AI Websites
+
+AI platforms provide:
+
+* Faster workflow
+* Better creativity
+* Improved productivity
+* Time saving
+* Easy automation
+
+How AI Websites Help Beginners
+
+Beginners use AI tools to:
+
+* Learn skills faster
+* Create content
+* Build online businesses
+* Improve work quality
+
+AI technology makes difficult tasks easier and more efficient.
+
+Conclusion
+
+Free AI websites are transforming the digital world in 2026. Learning platforms like ChatGPT, Canva AI, Gemini and Leonardo AI can help users improve productivity, creativity and online success.
+
+`
+},
+
+{
+title:"Best AI Tools for Students",
+content:`
+
+Best AI Tools for Students
+
+Artificial Intelligence tools are helping students improve learning, save time and increase productivity in 2026. Students around the world now use AI platforms daily for studying, research and assignments.
+
+AI tools help students:
+- Learn faster
+- Create notes
+- Improve writing
+- Solve problems
+- Organize study schedules
+
+1. ChatGPT
+
+ChatGPT is one of the most popular AI tools for students. It helps users:
+- Understand difficult topics
+- Generate summaries
+- Solve coding problems
+- Improve writing skills
+- Practice learning
+
+Students use ChatGPT for homework, research and productivity.
+
+2. Canva AI
+
+Canva AI helps students create:
+- Presentations
+- Posters
+- School projects
+- Infographics
+- Social media designs
+
+Canva makes designing easy for beginners.
+
+3. Grammarly
+
+Grammarly improves:
+- Grammar
+- Spelling
+- Sentence structure
+- Writing clarity
+
+Students use Grammarly to improve essays and assignments.
+
+4. Notion AI
+
+Notion AI helps students:
+- Organize notes
+- Manage tasks
+- Create study schedules
+- Improve productivity
+
+Many students use Notion daily for planning and organization.
+
+5. Gemini AI
+
+Gemini AI helps users:
+- Research information
+- Learn topics faster
+- Generate summaries
+- Improve understanding
+
+Benefits of AI Tools for Students
+
+AI tools provide:
+- Faster learning
+- Better organization
+- Improved productivity
+- Time saving
+- Smarter studying
+
+How AI Is Changing Education
+
+Modern AI platforms are transforming education worldwide. Students now have access to smart learning tools that improve efficiency and simplify difficult tasks.
+
+Conclusion
+
+AI tools are becoming essential for students in 2026. Learning platforms like ChatGPT, Canva AI and Grammarly can help students study smarter, improve productivity and achieve better results.
+
+`
+},
+
+{
+title:"How to Make Money Online",
+content:`
+
+How to Make Money Online
+
+Making money online has become one of the biggest opportunities in the digital world. Millions of people now earn online using freelancing, blogging, YouTube and digital businesses.
+
+Students, freelancers and creators all use online platforms to build careers and generate income.
+
+1. Freelancing
+
+Freelancing is one of the fastest ways to earn online.
+
+Popular freelancing skills include:
+- Graphic design
+- Video editing
+- Web development
+- SEO
+- Content writing
+
+Freelancers use platforms like Fiverr and Upwork to find clients globally.
+
+2. Blogging
+
+Blogging allows creators to publish useful articles online and earn through:
+- Google AdSense
+- Affiliate marketing
+- Sponsored posts
+
+SEO and quality content help blogs grow faster.
+
+3. YouTube
+
+YouTube creators earn money through:
+- Ads
+- Sponsorships
+- Affiliate links
+- Memberships
+
+Consistency and quality videos improve channel growth.
+
+4. Affiliate Marketing
+
+Affiliate marketing helps creators earn commissions by promoting products online.
+
+When users buy through affiliate links, creators receive a percentage of the sale.
+
+5. Selling Digital Products
+
+People also earn online by selling:
+- Ebooks
+- Templates
+- Courses
+- Digital art
+
+Benefits of Online Earning
+
+- Flexible schedule
+- Work from home
+- Global opportunities
+- Unlimited growth potential
+
+Challenges
+
+Online success requires:
+- Consistency
+- Skill development
+- Patience
+- Hard work
+
+Conclusion
+
+Online earning opportunities continue growing rapidly worldwide. People who learn digital skills and stay consistent can build successful online businesses and careers in 2026.
+
+`
+},
+
+{
+title:"Top Freelancing Skills",
+content:`
+
+Top Freelancing Skills
+
+Freelancing has become one of the fastest growing online career options in 2026. Millions of freelancers now work from home and provide digital services to clients around the world.
+
+Freelancing gives people:
+- Flexible work schedules
+- Online income opportunities
+- Global clients
+- Career independence
+
+Learning valuable digital skills can help freelancers build successful online careers.
+
+1. Programming and Web Development
+
+Programming is one of the highest paying freelancing skills.
+
+Web developers create:
+- Websites
+- Web applications
+- Landing pages
+- Online stores
+
+Popular programming languages include:
+- HTML
+- CSS
+- JavaScript
+- Python
+
+Businesses always need skilled developers for digital projects.
+
+2. Graphic Design
+
+Graphic designers create visual content such as:
+- Logos
+- Posters
+- Social media posts
+- YouTube thumbnails
+- Branding materials
+
+Designers use tools like:
+- Canva
+- Photoshop
+- Illustrator
+
+Creative design skills are highly valuable online.
+
+3. Video Editing
+
+Video content is growing rapidly across platforms like:
+- YouTube
+- TikTok
+- Instagram
+
+Video editors create:
+- Shorts
+- Reels
+- Marketing videos
+- YouTube content
+
+Editors use tools like:
+- Premiere Pro
+- CapCut
+- DaVinci Resolve
+
+4. Content Writing
+
+Content writers produce:
+- Blog articles
+- SEO content
+- Website text
+- Product descriptions
+
+Good writing skills help businesses improve online visibility.
+
+5. AI Content Creation
+
+AI tools are now helping freelancers:
+- Generate ideas
+- Improve workflow
+- Save time
+- Create faster content
+
+Freelancers use AI tools like:
+- ChatGPT
+- Canva AI
+- Gemini AI
+
+6. SEO Services
+
+SEO experts help websites:
+- Rank higher on Google
+- Increase traffic
+- Improve visibility
+
+SEO skills are highly important for online businesses.
+
+Benefits of Freelancing
+
+Freelancing offers:
+- Work from home
+- Flexible lifestyle
+- Unlimited earning potential
+- Global opportunities
+
+Conclusion
+
+Freelancing skills like programming, graphic design, writing and AI content creation are becoming more valuable every year. People who learn modern digital skills can build successful online careers in 2026.
+
+`
+},
+
+{
+title:"Best SEO Tips",
+content:`
+
+Best SEO Tips
+
+SEO stands for Search Engine Optimization. SEO helps websites rank higher on Google and attract more visitors organically.
+
+Millions of websites compete online every day, so good SEO is extremely important for:
+- Bloggers
+- Businesses
+- Freelancers
+- Online stores
+
+SEO improves website visibility and helps websites grow over time.
+
+1. Create Quality Content
+
+Content is one of the most important SEO factors.
+
+Good content should:
+- Be useful
+- Solve user problems
+- Include proper headings
+- Be easy to read
+
+Google prefers high-quality and original articles.
+
+2. Use Keywords Naturally
+
+Keywords are the words users search on Google.
+
+Examples:
+- Best AI tools
+- SEO tips
+- Online earning
+
+Keywords should be added naturally in:
+- Titles
+- Headings
+- Paragraphs
+
+Avoid keyword stuffing because it can reduce rankings.
+
+3. Improve Website Speed
+
+Fast websites provide better user experience.
+
+Ways to improve speed:
+- Compress images
+- Use clean code
+- Avoid heavy files
+- Optimize scripts
+
+Fast-loading websites usually rank better.
+
+4. Mobile-Friendly Design
+
+Most users browse websites using smartphones.
+
+Responsive websites:
+- Look good on mobile
+- Improve SEO
+- Increase user engagement
+
+Mobile optimization is very important in modern SEO.
+
+5. Use Internal Links
+
+Internal links connect pages within the same website.
+
+Benefits include:
+- Better navigation
+- Improved SEO structure
+- Increased page views
+
+6. Optimize Images
+
+Images should:
+- Load quickly
+- Use proper file names
+- Include alt text
+
+Optimized images improve speed and SEO performance.
+
+7. Write Attractive Titles
+
+SEO-friendly titles:
+- Include keywords
+- Explain the topic clearly
+- Attract clicks
+
+Good titles improve traffic from search engines.
+
+Benefits of SEO
+
+SEO helps websites:
+- Increase traffic
+- Rank higher on Google
+- Improve online visibility
+- Grow organically
+
+Conclusion
+
+SEO is one of the most important digital skills in 2026. Learning SEO basics can help bloggers, freelancers and businesses improve website growth and online success.
+
+`
+},
+
+{
+title:"Top Passive Income Ideas",
+content:`
+
+Top Passive Income Ideas
+
+Passive income is one of the most popular financial goals in the digital world. Passive income allows people to earn money continuously with less daily effort after initial work is completed.
+
+Millions of people now use online platforms to build passive income systems through content creation, blogging and digital businesses.
+
+1. Blogging
+
+Blogging is one of the best passive income methods online.
+
+Bloggers earn money through:
+- Google AdSense
+- Affiliate marketing
+- Sponsored articles
+- Digital products
+
+Useful SEO-friendly content helps blogs attract long-term traffic.
+
+2. Affiliate Marketing
+
+Affiliate marketing allows creators to promote products and earn commissions from sales.
+
+Affiliate marketers:
+- Share product links
+- Write reviews
+- Create tutorials
+- Recommend services
+
+When users purchase through affiliate links, creators receive commissions.
+
+3. YouTube Automation
+
+YouTube automation channels generate income using:
+- Ads
+- Sponsorships
+- Affiliate marketing
+
+Creators hire editors, voice artists and script writers to automate content production.
+
+4. Selling Digital Products
+
+Digital products include:
+- Ebooks
+- Online courses
+- Templates
+- Digital art
+
+Digital products can generate long-term recurring income.
+
+5. Print On Demand
+
+Print on demand businesses sell:
+- T-shirts
+- Mugs
+- Posters
+- Hoodies
+
+Products are printed only after customers place orders.
+
+Benefits of Passive Income
+
+Passive income provides:
+- Financial freedom
+- Flexible lifestyle
+- Long-term earnings
+- Online business growth
+
+Challenges
+
+Building passive income requires:
+- Patience
+- Consistency
+- Quality content
+- Smart marketing
+
+Conclusion
+
+Passive income opportunities continue growing rapidly in 2026. Blogging, affiliate marketing and YouTube automation are among the best ways to build long-term online income.
+
+`
+},
+
+{
+title:"Best ChatGPT Prompts",
+content:`
+
+Best ChatGPT Prompts
+
+ChatGPT prompts help users generate smarter AI responses and improve productivity. A good prompt gives clear instructions so the AI can produce better results.
+
+Millions of users now use ChatGPT for:
+- Writing
+- Research
+- Learning
+- Coding
+- Business ideas
+- Productivity
+
+1. Content Writing Prompts
+
+Examples:
+- Write a professional blog article
+- Create SEO-friendly content
+- Generate social media captions
+
+These prompts help bloggers and creators save time.
+
+2. Learning Prompts
+
+Students use prompts like:
+- Explain SEO for beginners
+- Teach JavaScript step by step
+- Summarize this topic simply
+
+Educational prompts improve learning efficiency.
+
+3. Business Prompts
+
+Business owners use prompts to:
+- Create marketing strategies
+- Generate product ideas
+- Build business plans
+
+AI helps businesses improve productivity and creativity.
+
+4. Coding Prompts
+
+Programmers use ChatGPT for:
+- Debugging code
+- Learning programming
+- Building websites
+- Creating projects
+
+Coding prompts improve workflow and learning speed.
+
+5. Productivity Prompts
+
+Examples:
+- Create a study schedule
+- Build a daily routine
+- Generate productivity tips
+
+These prompts help users organize work efficiently.
+
+How to Write Better Prompts
+
+Good prompts should:
+- Be clear
+- Include details
+- Explain goals properly
+
+Detailed prompts generate better AI responses.
+
+Benefits of ChatGPT Prompts
+
+- Faster workflow
+- Improved creativity
+- Better AI results
+- Time saving
+
+Conclusion
+
+Learning how to write effective ChatGPT prompts can improve productivity, creativity and online work efficiency in 2026.
+
+`
+},
+
+{
+title:"AI Tools for Content Creators",
+content:`
+
+AI Tools for Content Creators
+
+Artificial Intelligence tools are helping content creators produce better content faster and more efficiently in 2026.
+
+Creators now use AI for:
+- Thumbnails
+- Video editing
+- Script writing
+- Content ideas
+- Graphic design
+
+AI tools improve productivity and help creators save time.
+
+1. ChatGPT
+
+ChatGPT helps creators:
+- Generate video ideas
+- Write scripts
+- Create captions
+- Produce blog articles
+
+Many YouTubers and bloggers use ChatGPT daily.
+
+2. Canva AI
+
+Canva AI helps creators design:
+- YouTube thumbnails
+- Social media posts
+- Posters
+- Presentations
+
+Canva is beginner-friendly and widely used online.
+
+3. Leonardo AI
+
+Leonardo AI generates:
+- AI artwork
+- Creative illustrations
+- Gaming assets
+- Thumbnail designs
+
+Artists and designers use Leonardo AI to improve creativity.
+
+4. CapCut AI
+
+CapCut AI helps creators:
+- Edit videos
+- Add subtitles
+- Improve visuals
+- Create short-form content
+
+Video creators use CapCut for TikTok, YouTube Shorts and Instagram Reels.
+
+5. Grammarly
+
+Grammarly improves:
+- Grammar
+- Writing quality
+- Sentence clarity
+
+Writers and bloggers use Grammarly to improve content quality.
+
+Benefits of AI Tools
+
+AI tools provide:
+- Faster content creation
+- Better creativity
+- Improved productivity
+- Easier workflow
+
+How AI Is Changing Content Creation
+
+Modern creators now use AI daily to automate repetitive tasks and improve efficiency.
+
+AI tools allow creators to:
+- Produce more content
+- Save time
+- Improve quality
+
+Conclusion
+
+AI tools are transforming content creation in 2026. Platforms like ChatGPT, Canva AI and Leonardo AI help creators build professional content faster and more efficiently.
+
+`
+},
+
+{
+title:"How Blogging Works",
+content:`
+
+How Blogging Works
+
+Blogging is one of the most popular online business models in the digital world. Bloggers create useful content and publish articles on websites to attract visitors from search engines and social media.
+
+Millions of people now use blogging to:
+- Share knowledge
+- Build online audiences
+- Earn passive income
+- Grow businesses
+
+1. Choosing a Niche
+
+A niche is the main topic of a blog.
+
+Popular blogging niches include:
+- AI tools
+- Technology
+- Finance
+- Online earning
+- Health
+- Education
+
+Choosing a focused niche helps blogs grow faster.
+
+2. Creating a Website
+
+Bloggers create websites using platforms like:
+- WordPress
+- Blogger
+- Netlify
+
+A professional website improves user experience and SEO.
+
+3. Writing Articles
+
+Bloggers publish useful and informative articles regularly.
+
+Good blog articles should:
+- Solve problems
+- Use proper headings
+- Include keywords naturally
+- Be easy to read
+
+Quality content helps blogs rank higher on Google.
+
+4. SEO Optimization
+
+SEO helps blogs attract traffic from search engines.
+
+Bloggers use SEO to:
+- Rank articles
+- Increase visibility
+- Grow organic traffic
+
+SEO is one of the most important blogging skills.
+
+5. Monetization Methods
+
+Bloggers earn money through:
+- Google AdSense
+- Affiliate marketing
+- Sponsored posts
+- Digital products
+
+Successful blogs can generate passive income for years.
+
+Benefits of Blogging
+
+- Work from home
+- Passive income
+- Global audience
+- Personal branding
+
+Challenges
+
+Blogging requires:
+- Patience
+- Consistency
+- SEO knowledge
+- Content creation skills
+
+Conclusion
+
+Blogging continues growing rapidly in 2026. People who create quality content and learn SEO can build successful online businesses and long-term passive income.
+
+`
+},
+
+{
+title:"Top Online Business Ideas",
+content:`
+
+Top Online Business Ideas
+
+Online businesses are becoming more profitable every year. The internet allows people to start businesses with low investment and reach customers globally.
+
+Digital businesses provide:
+- Flexible work
+- Global opportunities
+- Scalable income
+- Online growth
+
+1. Blogging Business
+
+Blogging businesses generate income through:
+- Ads
+- Affiliate marketing
+- Sponsored content
+
+SEO and quality articles help blogs grow faster.
+
+2. YouTube Channel
+
+YouTube creators earn money through:
+- Ads
+- Sponsorships
+- Affiliate links
+
+Video content is growing rapidly worldwide.
+
+3. Freelancing Agency
+
+Freelancers build agencies providing:
+- Graphic design
+- SEO
+- Web development
+- Content writing
+
+Agencies can scale by hiring teams.
+
+4. E-commerce Store
+
+Online stores sell:
+- Physical products
+- Digital products
+- Print on demand products
+
+E-commerce continues expanding globally.
+
+5. AI Content Services
+
+AI businesses provide:
+- AI-generated content
+- Thumbnail creation
+- Automation services
+- Marketing solutions
+
+AI services are becoming highly profitable.
+
+Benefits of Online Businesses
+
+- Low startup cost
+- Work from anywhere
+- Global customers
+- Growth opportunities
+
+Conclusion
+
+Online businesses are creating massive opportunities in 2026. People with digital skills and consistency can build successful online brands and income streams.
+
+`
+},
+
+{
+title:"How Students Earn Online",
+content:`
+
+How Students Earn Online
+
+Students around the world are now earning money online using digital skills and internet platforms. Online earning helps students become financially independent while continuing education.
+
+Students use online methods such as:
+- Freelancing
+- Blogging
+- YouTube
+- Affiliate marketing
+
+1. Freelancing
+
+Freelancing is one of the easiest ways for students to earn online.
+
+Popular freelancing skills include:
+- Graphic design
+- Video editing
+- Content writing
+- Programming
+
+Students use Fiverr and Upwork to find clients globally.
+
+2. Blogging
+
+Students create blogs about:
+- Education
+- Technology
+- AI tools
+- Online earning
+
+Blogs generate income through ads and affiliate marketing.
+
+3. YouTube Content Creation
+
+Students earn from:
+- YouTube ads
+- Sponsorships
+- Affiliate links
+
+Educational and entertainment content perform well online.
+
+4. Selling Digital Products
+
+Students also sell:
+- Notes
+- Ebooks
+- Templates
+- Courses
+
+Digital products create passive income opportunities.
+
+Benefits of Online Earning for Students
+
+- Flexible schedule
+- Skill development
+- Financial independence
+- Real-world experience
+
+Challenges
+
+Students must manage:
+- Time
+- Consistency
+- Learning new skills
+
+Conclusion
+
+Online earning opportunities for students continue growing rapidly in 2026. Students who learn useful digital skills can build successful online careers while studying.
+
+`
+},
+
+{
+title:"Best AI Websites",
+content:`
+
+Best AI Websites
+
+AI websites are transforming the digital world in 2026. Millions of users now use AI platforms daily for productivity, creativity and learning.
+
+AI websites help users:
+- Write content
+- Create images
+- Improve productivity
+- Learn faster
+- Automate tasks
+
+1. ChatGPT
+
+ChatGPT is one of the most powerful AI assistants.
+
+Users use ChatGPT for:
+- Writing
+- Coding
+- Research
+- Business ideas
+- Learning
+
+2. Gemini AI
+
+Gemini AI is Google's advanced AI assistant.
+
+It helps users:
+- Summarize content
+- Research topics
+- Improve productivity
+
+3. Canva AI
+
+Canva AI helps users create:
+- Graphics
+- Presentations
+- Thumbnails
+- Social media designs
+
+4. Leonardo AI
+
+Leonardo AI generates:
+- AI artwork
+- Gaming assets
+- Creative designs
+
+5. Grammarly
+
+Grammarly improves:
+- Grammar
+- Writing quality
+- Sentence clarity
+
+Benefits of AI Websites
+
+- Faster workflow
+- Better creativity
+- Increased productivity
+- Time saving
+
+Conclusion
+
+AI websites are becoming essential tools for students, freelancers and creators in 2026. Platforms like ChatGPT, Gemini and Canva AI continue transforming online work and learning.
+
+`
+},
+
+{
+title:"Top Productivity Apps",
+content:`
+
+Top Productivity Apps
+
+Productivity apps help people manage tasks, improve focus and organize work more efficiently. Students, freelancers and business owners use productivity tools daily to save time and increase efficiency.
+
+1. Notion
+
+Notion helps users:
+- Create notes
+- Organize tasks
+- Manage projects
+- Plan schedules
+
+Many students and freelancers use Notion daily.
+
+2. Trello
+
+Trello uses boards and cards to organize workflow visually.
+
+It is useful for:
+- Team collaboration
+- Task management
+- Content planning
+
+3. Todoist
+
+Todoist allows users to:
+- Create task lists
+- Set reminders
+- Track productivity
+
+4. Google Keep
+
+Google Keep helps users:
+- Save notes
+- Create reminders
+- Organize ideas quickly
+
+5. Microsoft To Do
+
+Microsoft To Do improves:
+- Daily planning
+- Workflow organization
+- Productivity tracking
+
+Benefits of Productivity Apps
+
+- Better focus
+- Time management
+- Improved organization
+- Faster workflow
+
+Why Productivity Matters
+
+Good productivity helps people:
+- Complete work faster
+- Reduce stress
+- Achieve goals efficiently
+
+Conclusion
+
+Productivity apps are essential tools in 2026. Platforms like Notion, Trello and Todoist help users improve organization, focus and efficiency in daily life.
+
+`
+},
+
+{
+title:"How Google Ranking Works",
+content:`
+
+How Google Ranking Works
+
+Google uses advanced algorithms to rank websites in search results. Websites with high-quality content, good SEO and better user experience usually rank higher on Google.
+
+Millions of websites compete online every day, so understanding Google ranking factors is very important for bloggers and businesses.
+
+1. Quality Content
+
+Google prefers websites that provide:
+- Useful information
+- Original content
+- Problem-solving articles
+- Easy readability
+
+High-quality content improves rankings over time.
+
+2. SEO Optimization
+
+SEO helps search engines understand website content.
+
+Important SEO factors include:
+- Keywords
+- Meta descriptions
+- Headings
+- Internal linking
+
+Good SEO improves visibility on Google.
+
+3. Website Speed
+
+Fast websites provide better user experience.
+
+Slow websites may lose visitors and rankings.
+
+Ways to improve speed:
+- Compress images
+- Use optimized code
+- Avoid heavy scripts
+
+4. Mobile-Friendly Design
+
+Most users browse using smartphones.
+
+Responsive websites:
+- Improve user experience
+- Rank better on Google
+- Increase engagement
+
+5. Backlinks
+
+Backlinks are links from other websites.
+
+Quality backlinks improve:
+- Authority
+- Trust
+- Search rankings
+
+6. User Experience
+
+Google values websites that are:
+- Easy to navigate
+- Cleanly designed
+- Helpful for visitors
+
+Benefits of Higher Rankings
+
+- More traffic
+- Better visibility
+- Increased business growth
+
+Conclusion
+
+Google rankings depend on SEO, quality content and good user experience. Websites that consistently publish useful content can achieve long-term growth and visibility online.
+
+`
+},
+
+{
+title:"Best Freelancing Websites",
+content:`
+
+Best Freelancing Websites
+
+Freelancing websites connect skilled workers with clients around the world. Millions of freelancers now use online platforms to earn money from home.
+
+Freelancing platforms help users:
+- Find projects
+- Build careers
+- Work remotely
+- Earn online income
+
+1. Fiverr
+
+Fiverr is one of the most popular freelancing platforms.
+
+Freelancers sell services such as:
+- Graphic design
+- Video editing
+- SEO
+- Writing
+- Programming
+
+Fiverr is beginner-friendly and widely used worldwide.
+
+2. Upwork
+
+Upwork allows freelancers to:
+- Apply for projects
+- Work with companies
+- Build long-term clients
+
+Upwork is popular among professional freelancers.
+
+3. Freelancer.com
+
+Freelancer.com provides projects for:
+- Developers
+- Designers
+- Writers
+- Marketers
+
+Users bid on projects and compete globally.
+
+4. PeoplePerHour
+
+PeoplePerHour focuses on:
+- Hourly freelance work
+- Business services
+- Creative projects
+
+5. Toptal
+
+Toptal connects businesses with highly skilled professionals in:
+- Development
+- Finance
+- Design
+
+Benefits of Freelancing Websites
+
+- Global clients
+- Flexible work
+- Online income
+- Career growth
+
+Conclusion
+
+Freelancing websites like Fiverr and Upwork are creating massive online opportunities in 2026. Skilled freelancers can build successful online careers using these platforms.
+
+`
+},
+
+{
+title:"How Affiliate Marketing Works",
+content:`
+
+How Affiliate Marketing Works
+
+Affiliate marketing is one of the most popular online earning methods. It allows creators and marketers to earn commissions by promoting products or services online.
+
+Affiliate marketing is widely used by:
+- Bloggers
+- YouTubers
+- Influencers
+- Website owners
+
+1. Joining Affiliate Programs
+
+Creators join affiliate programs from companies and receive special affiliate links.
+
+Popular affiliate programs include:
+- Amazon Associates
+- Hosting companies
+- Digital products
+- Online tools
+
+2. Promoting Products
+
+Affiliate marketers promote products using:
+- Blog articles
+- YouTube videos
+- Social media posts
+- Tutorials
+
+3. Earning Commissions
+
+When users purchase products through affiliate links, creators receive commissions from sales.
+
+4. SEO and Traffic
+
+SEO helps affiliate marketers:
+- Rank articles on Google
+- Increase traffic
+- Generate more sales
+
+Traffic is essential for affiliate success.
+
+Benefits of Affiliate Marketing
+
+- Passive income
+- Low investment
+- Flexible work
+- Global opportunities
+
+Challenges
+
+Affiliate marketing requires:
+- Patience
+- Quality content
+- Marketing skills
+- Audience trust
+
+Conclusion
+
+Affiliate marketing continues growing rapidly in 2026. Bloggers, creators and businesses use affiliate systems to build passive income and online businesses successfully.
+
+`
+},
+
+{
+title:"Best Online Skills",
+content:`
+
+Best Online Skills
+
+Digital skills are becoming essential for modern careers and online businesses. People with valuable online skills can earn money remotely and build successful careers in the digital world.
+
+1. Web Development
+
+Web developers create:
+- Websites
+- Landing pages
+- Online stores
+
+Programming skills remain highly valuable globally.
+
+2. Graphic Design
+
+Graphic designers create:
+- Logos
+- Posters
+- Thumbnails
+- Branding materials
+
+Creative design is important for businesses and creators.
+
+3. SEO
+
+SEO experts help websites:
+- Rank on Google
+- Increase traffic
+- Improve visibility
+
+SEO is essential for online growth.
+
+4. Content Writing
+
+Writers create:
+- Blog articles
+- Website content
+- Marketing copy
+
+Good writing skills improve digital communication.
+
+5. Video Editing
+
+Video editors create:
+- YouTube videos
+- Reels
+- Marketing videos
+
+Video content continues growing rapidly online.
+
+6. AI Skills
+
+AI tools help users:
+- Improve productivity
+- Automate work
+- Generate content
+
+AI skills are becoming increasingly important.
+
+Benefits of Online Skills
+
+- Work from home
+- Online income
+- Career flexibility
+- Global opportunities
+
+Conclusion
+
+Learning online skills is one of the best investments for the future. Digital careers and remote work opportunities continue expanding in 2026.
+
+`
+},
+
+{
+title:"Top AI Image Generators",
+content:`
+
+Top AI Image Generators
+
+AI image generators allow users to create artwork, illustrations and thumbnails instantly using artificial intelligence.
+
+Millions of creators and designers now use AI image tools for:
+- Artwork
+- Social media graphics
+- Thumbnails
+- Creative projects
+
+1. Leonardo AI
+
+Leonardo AI is one of the most popular AI image platforms.
+
+Users create:
+- Gaming assets
+- AI artwork
+- Illustrations
+- Creative visuals
+
+2. Midjourney
+
+Midjourney creates highly artistic AI images with advanced detail and creativity.
+
+3. DALL·E
+
+DALL·E generates realistic and creative AI images from text prompts.
+
+4. Canva AI
+
+Canva AI helps users create:
+- Posters
+- Social graphics
+- YouTube thumbnails
+
+5. Adobe Firefly
+
+Adobe Firefly provides professional AI image generation tools for creators and designers.
+
+Benefits of AI Image Generators
+
+- Faster design process
+- Better creativity
+- Time saving
+- Professional visuals
+
+How AI Is Changing Design
+
+AI tools help creators generate high-quality graphics quickly and improve content production.
+
+Conclusion
+
+AI image generators are transforming creative industries in 2026. Tools like Leonardo AI and Canva AI help creators produce stunning visuals more efficiently.
+
+`
+},
+
+{
+title:"How to Grow a Website",
+content:`
+
+How to Grow a Website
+
+Growing a website requires consistency, SEO and quality content. Successful websites attract visitors through search engines, social media and useful information.
+
+1. Publish Quality Content
+
+Useful articles help websites:
+- Rank on Google
+- Increase traffic
+- Build trust
+
+Consistency is very important.
+
+2. Learn SEO
+
+SEO improves:
+- Google rankings
+- Website visibility
+- Organic traffic
+
+Keywords and optimization help websites grow faster.
+
+3. Improve Website Design
+
+Professional websites:
+- Look modern
+- Load quickly
+- Improve user experience
+
+4. Use Social Media
+
+Social media helps websites:
+- Reach audiences
+- Increase traffic
+- Build communities
+
+5. Stay Consistent
+
+Website growth takes time and patience.
+
+Regular publishing improves long-term success.
+
+Conclusion
+
+Consistent content creation and SEO are essential for growing websites successfully in 2026.
+
+`
+},
+
+{
+title:"Best Ways to Stay Productive",
+content:`
+
+Best Ways to Stay Productive
+
+Productivity helps people complete work efficiently and achieve goals faster. Students, freelancers and business owners all benefit from good productivity habits.
+
+1. Create Daily Plans
+
+Planning helps organize:
+- Tasks
+- Goals
+- Schedules
+
+Daily planning improves focus and time management.
+
+2. Avoid Distractions
+
+Reducing distractions improves:
+- Concentration
+- Workflow
+- Efficiency
+
+3. Use Productivity Apps
+
+Apps like:
+- Notion
+- Trello
+- Todoist
+
+help users manage work effectively.
+
+4. Take Breaks
+
+Short breaks improve:
+- Mental focus
+- Energy levels
+- Creativity
+
+5. Set Clear Goals
+
+Clear goals help users:
+- Stay motivated
+- Track progress
+- Improve performance
+
+Conclusion
+
+Planning, focus and consistency are some of the best ways to improve productivity and achieve success in daily life.
+
+`
+},
+
+{
+title:"Remote Jobs in 2026",
+content:`
+
+Remote Jobs in 2026
+
+Remote jobs are becoming increasingly popular around the world. Many companies now hire employees and freelancers who work from home using the internet.
+
+Remote work provides:
+- Flexible schedules
+- Online opportunities
+- Better work-life balance
+
+1. Web Development
+
+Developers work remotely building:
+- Websites
+- Applications
+- Online systems
+
+2. Graphic Design
+
+Designers create:
+- Branding
+- Graphics
+- Social media content
+
+3. Content Writing
+
+Writers create:
+- Articles
+- Marketing content
+- SEO blogs
+
+4. Video Editing
+
+Video editors work remotely for:
+- YouTube creators
+- Businesses
+- Agencies
+
+5. Virtual Assistance
+
+Virtual assistants help businesses manage:
+- Emails
+- Scheduling
+- Customer support
+
+Benefits of Remote Jobs
+
+- Work from home
+- Flexible lifestyle
+- Global opportunities
+- Reduced travel costs
+
+Conclusion
+
+Remote work opportunities continue growing rapidly in 2026. Digital skills allow people to build flexible online careers from anywhere in the world.
+
+`
+},
+
+{
+title: "Best Digital Marketing Tips",
+content: `
+Digital marketing strategies help businesses grow online audiences. Good marketing increases brand awareness, traffic, and sales through platforms like social media, SEO, and ads.
+
+1. Social Media Marketing
+Use platforms like Facebook, Instagram, and TikTok to reach audience.
+
+2. SEO Optimization
+Improve website ranking on Google for organic traffic.
+
+3. Content Marketing
+Create valuable blogs, videos, and posts.
+
+4. Paid Ads
+Run targeted ads for fast results.
+
+Conclusion
+A strong digital marketing strategy combines SEO, content, and ads for best results.
+`
+},
+
+{
+title: "AI for Freelancers",
+content: `
+Freelancers use AI tools to improve speed and productivity in daily work.
+
+AI helps in:
+- Writing content
+- Designing graphics
+- Coding assistance
+- Managing tasks
+
+Popular AI tools:
+- ChatGPT for writing
+- Canva AI for design
+- Automation tools for workflow
+
+Conclusion
+AI allows freelancers to work faster, smarter, and more efficiently.
+`
+},
+
+{
+title: "How SEO Improves Traffic",
+content: `
+SEO (Search Engine Optimization) helps websites attract organic visitors from search engines like Google.
+
+Key benefits:
+- Higher Google ranking
+- More organic traffic
+- Better visibility
+
+SEO techniques:
+1. Keyword optimization
+2. Quality content
+3. Backlinks
+4. Fast loading website
+
+Conclusion
+Good SEO brings long-term free traffic to websites.
+`
+},
+
+{
+title: "Best Tools for Bloggers",
+content: `
+Bloggers use different tools to improve writing, SEO, and productivity.
+
+Useful tools:
+- Grammarly for grammar checking
+- Google Keyword Planner for SEO
+- Canva for graphics
+- ChatGPT for content ideas
+
+Conclusion
+Using the right tools helps bloggers grow faster and create better content.
+`
+},
+
+{
+title: "Top Work From Home Jobs",
+content: `
+Work from home jobs are becoming very popular worldwide.
+
+Top jobs include:
+- Web development
+- Content writing
+- Graphic design
+- Video editing
+- Virtual assistant
+
+Benefits:
+- Flexible time
+- Work from anywhere
+- Global opportunities
+
+Conclusion
+Remote jobs offer freedom and better career growth in the digital era.
+`
+}
+,
+
+{
+title: "How to Learn Faster",
+content: `
+How to Learn Faster
+
+Learning faster is not about studying more hours, but about using smart techniques that improve understanding and memory retention.
+
+1. Active Learning
+Instead of just reading, actively engage with the topic:
+- Take notes
+- Ask questions
+- Teach someone else
+
+2. Spaced Repetition
+Revise information at regular intervals:
+- After 1 day
+- After 3 days
+- After 7 days
+
+This helps move knowledge into long-term memory.
+
+3. Focused Study Sessions
+Use the Pomodoro technique:
+- 25 minutes study
+- 5 minutes break
+
+It improves concentration and reduces fatigue.
+
+4. Avoid Multitasking
+Studying multiple things at once reduces focus. Stick to one topic at a time.
+
+5. Practice Regularly
+Daily practice improves speed, understanding, and confidence.
+
+Conclusion
+Learning faster is possible when you use focus, repetition, and smart study techniques consistently.
+`
+},
+
+{
+title: "Best AI Apps",
+content: `
+Best AI Apps
+
+AI apps are transforming the way people work, learn, and create content. They save time and improve productivity in many fields.
+
+1. ChatGPT
+Used for:
+- Writing articles
+- Answering questions
+- Coding help
+- Idea generation
+
+2. Canva AI
+Used for:
+- Graphic design
+- Social media posts
+- Presentations
+
+3. Grammarly
+Used for:
+- Grammar correction
+- Writing improvement
+- Professional communication
+
+4. Leonardo AI
+Used for:
+- Image generation
+- Digital art creation
+- Creative design work
+
+5. AI Video Tools
+Used for:
+- Video editing
+- Automation
+- Content creation
+
+Conclusion
+AI apps help users work faster, smarter, and more efficiently in almost every digital field.
+`
+},
+
+{
+title: "Top YouTube Growth Tips",
+content: `
+Top YouTube Growth Tips
+
+Growing a YouTube channel requires consistency, quality content, and smart strategy.
+
+1. Consistency
+Upload videos regularly to keep audience engaged.
+
+2. Quality Content
+Make videos that provide value:
+- Education
+- Entertainment
+- Problem solving
+
+3. SEO Optimization
+Use:
+- Keywords in titles
+- Descriptions
+- Tags
+
+4. Attractive Thumbnails
+Thumbnails should be:
+- Clear
+- Eye-catching
+- Simple
+
+5. Audience Engagement
+Reply to comments and build a community.
+
+Conclusion
+YouTube growth depends on consistency, quality, and smart optimization strategies.
+`
+},
+
+{
+title: "How Online Business Grows",
+content: `
+How Online Business Grows
+
+Online businesses grow through digital marketing, branding, and customer engagement.
+
+1. Strong Online Presence
+A website and social media presence are essential.
+
+2. SEO (Search Engine Optimization)
+Helps bring organic traffic from Google.
+
+3. Social Media Marketing
+Platforms like Instagram and Facebook help reach more customers.
+
+4. Paid Advertising
+Ads help quickly increase visibility and sales.
+
+5. Customer Trust
+Good reviews and service build long-term trust.
+
+Conclusion
+Online business success depends on visibility, marketing, and customer satisfaction.
+`
+},
+
+{
+title: "Best Online Courses",
+content: `
+Best Online Courses
+
+Online learning platforms provide opportunities to gain skills and build careers from anywhere in the world.
+
+1. Programming Courses
+Learn:
+- Web development
+- App development
+- Software engineering
+
+2. Digital Marketing Courses
+Learn:
+- SEO
+- Social media marketing
+- Content creation
+
+3. Design Courses
+Learn:
+- Graphic design
+- UI/UX design
+- Video editing
+
+4. Business Courses
+Learn:
+- Entrepreneurship
+- E-commerce
+- Management skills
+
+5. AI & Technology Courses
+Learn:
+- Artificial intelligence
+- Machine learning
+- Automation tools
+
+Conclusion
+Online courses help people build skills and create better career opportunities in the digital world.
+`
+}
+
+,
+{
+title: "Top Graphic Design Tips",
+content: `
+Top Graphic Design Tips
+
+Graphic design is the art of communicating messages visually. Good design helps brands look professional, attract customers, and build trust.
+
+1. Use Simple Layouts
+A clean layout is more powerful than a crowded design. Too many elements confuse the viewer.
+
+2. Choose Right Colors
+Colors affect emotions:
+- Blue = trust
+- Red = energy
+- Green = growth
+
+3. Typography Matters
+Use readable fonts. Avoid too many font styles in one design.
+
+4. Consistency in Branding
+Keep logos, colors, and styles consistent across all platforms.
+
+5. Use White Space
+White space improves readability and makes design look modern.
+
+Conclusion
+Good graphic design combines simplicity, consistency, and visual balance to create strong branding.
+`
+},
+
+{
+title: "How AI Helps Students",
+content: `
+How AI Helps Students
+
+Artificial Intelligence is transforming education by making learning easier, faster, and more interactive.
+
+1. Research Assistance
+AI tools help students find information quickly and summarize long topics.
+
+2. Assignment Help
+Students can generate ideas, outlines, and explanations using AI.
+
+3. Personalized Learning
+AI adapts learning based on student level and speed.
+
+4. Time Saving
+Instead of searching for hours, AI provides instant answers.
+
+5. Better Understanding
+AI explains complex topics in simple language.
+
+Conclusion
+AI is becoming a powerful learning assistant that improves education quality and student productivity.
+`
+},
+
+{
+title: "Best Ways to Earn Passive Income",
+content: `
+Best Ways to Earn Passive Income
+
+Passive income means earning money even when you are not actively working every hour.
+
+1. Blogging
+Create content websites and earn through ads and affiliate marketing.
+
+2. YouTube Channels
+Videos can generate income for years after uploading.
+
+3. Digital Products
+Sell eBooks, courses, or templates online.
+
+4. Affiliate Marketing
+Promote products and earn commission on sales.
+
+5. Stock or Investments
+Long-term investments generate passive returns.
+
+Conclusion
+Passive income builds financial freedom and long-term stability if done consistently.
+`
+},
+
+{
+title: "Top AI Trends 2026",
+content: `
+Top AI Trends 2026
+
+AI is evolving rapidly and changing every industry in the world.
+
+1. AI Automation
+Businesses use AI to automate tasks like emails and data processing.
+
+2. AI Content Creation
+AI generates articles, videos, and images.
+
+3. AI in Healthcare
+AI helps in diagnosis and medical research.
+
+4. AI Chatbots
+Customer support is becoming fully automated.
+
+5. AI in Education
+Smart tutoring systems improve learning experience.
+
+Conclusion
+AI will continue to reshape industries and create new opportunities in 2026 and beyond.
+`
+},
+
+{
+title: "How to Improve Productivity",
+content: `
+How to Improve Productivity
+
+Productivity means doing more work in less time with better quality.
+
+1. Time Management
+Plan your day using schedules and task lists.
+
+2. Remove Distractions
+Avoid social media and unnecessary notifications.
+
+3. Prioritize Tasks
+Do important tasks first.
+
+4. Use Productivity Tools
+Apps like Trello and Notion help manage work.
+
+5. Take Breaks
+Short breaks improve focus and energy.
+
+Conclusion
+Productivity improves with discipline, planning, and focus.
+`
+},
+
+{
+title: "Best AI Tools for Business",
+content: `
+Best AI Tools for Business
+
+Businesses use AI tools to improve efficiency, marketing, and customer experience.
+
+1. ChatGPT
+Used for writing, support, and content ideas.
+
+2. Canva AI
+Used for branding and design.
+
+3. CRM AI Tools
+Manage customers and sales automatically.
+
+4. Marketing Automation Tools
+Send emails and ads automatically.
+
+5. Analytics AI Tools
+Analyze business performance and trends.
+
+Conclusion
+AI tools help businesses save time and increase profits.
+`
+},
+
+{
+title: "How to Rank on Google",
+content: `
+How to Rank on Google
+
+Ranking on Google requires SEO strategies and high-quality content.
+
+1. Keyword Research
+Find what people are searching for.
+
+2. Quality Content
+Write helpful and detailed articles.
+
+3. Backlinks
+Get links from other websites.
+
+4. Website Speed
+Fast websites rank higher.
+
+5. Mobile Optimization
+Your site must work on mobile devices.
+
+Conclusion
+SEO is a long-term strategy that brings free organic traffic.
+`
+},
+
+{
+title: "Top Online Earning Apps",
+content: `
+Top Online Earning Apps
+
+Many apps allow users to earn money online using mobile phones.
+
+1. Freelancing Apps
+Find work like writing and design.
+
+2. Survey Apps
+Earn by completing surveys.
+
+3. Content Creation Apps
+Earn through videos and posts.
+
+4. Affiliate Apps
+Promote products and earn commission.
+
+5. Task Apps
+Complete small tasks for money.
+
+Conclusion
+Online earning apps provide flexible income opportunities.
+`
+},
+
+{
+title: "How AI Improves Creativity",
+content: `
+How AI Improves Creativity
+
+AI is not replacing creativity; it is enhancing it.
+
+1. Idea Generation
+AI helps generate new ideas quickly.
+
+2. Design Assistance
+AI creates images and design suggestions.
+
+3. Writing Support
+AI helps writers improve content quality.
+
+4. Music and Art
+AI can create songs and artwork.
+
+5. Faster Workflows
+Creatives can finish projects faster.
+
+Conclusion
+AI boosts creativity by acting as a powerful assistant.
+`
+},
+
+{
+title: "Best Freelance Careers",
+content: `
+Best Freelance Careers
+
+Freelancing offers freedom, flexibility, and global opportunities.
+
+1. Web Development
+Build websites and applications.
+
+2. Graphic Design
+Create logos and branding.
+
+3. Content Writing
+Write blogs and articles.
+
+4. Video Editing
+Edit videos for creators and businesses.
+
+5. Digital Marketing
+Manage ads and SEO campaigns.
+
+Conclusion
+Freelancing is a growing career path with unlimited earning potential.
+`
+},
+
+{
+title: "Top SEO Keywords",
+content: `
+Top SEO Keywords
+
+Keywords are the foundation of search engine optimization.
+
+1. Short Tail Keywords
+Example: "SEO", "marketing"
+
+2. Long Tail Keywords
+Example: "best SEO tips for beginners"
+
+3. Trending Keywords
+Based on current searches.
+
+4. Location-Based Keywords
+Used for local SEO.
+
+5. Niche Keywords
+Focused on specific topics.
+
+Conclusion
+Using the right keywords improves website ranking and traffic.
+`
+},
+
+{
+title: "How AI Tools Save Time",
+content: `
+How AI Tools Save Time
+
+AI tools automate repetitive tasks and improve productivity.
+
+1. Automation
+AI handles emails, reports, and data entry.
+
+2. Faster Writing
+Content is generated in seconds.
+
+3. Smart Editing
+AI fixes grammar and improves quality.
+
+4. Design Automation
+Creates graphics instantly.
+
+5. Task Management
+Helps organize daily work.
+
+Conclusion
+AI saves time and allows users to focus on important tasks.
+`
+},
+
+{
+title: "Best Blogging Niches",
+content: `
+Best Blogging Niches
+
+Choosing the right niche is important for blogging success.
+
+1. AI and Technology
+High demand and fast growth.
+
+2. Finance
+Topics like investing and saving money.
+
+3. Health and Fitness
+Evergreen niche with large audience.
+
+4. Education
+Learning and tutorials.
+
+5. Lifestyle
+Travel, food, and daily life content.
+
+Conclusion
+Selecting a profitable niche increases blogging success chances.
+`
+},
+
+{
+title: "Top Internet Business Ideas",
+content: `
+Top Internet Business Ideas
+
+Online businesses are growing rapidly due to digital transformation.
+
+1. E-commerce Stores
+Sell products online.
+
+2. Digital Products
+Sell ebooks, courses, and templates.
+
+3. Blogging Websites
+Earn through ads and affiliate marketing.
+
+4. YouTube Channels
+Monetize video content.
+
+5. Freelance Services
+Offer skills globally.
+
+Conclusion
+Internet businesses offer scalable and flexible income opportunities.
+`
+}
+
+];
+
+
+const postsContainer = document.getElementById('posts');
+
+function loadPosts(){
+
+postsContainer.innerHTML='';
+
+posts.forEach((post,index)=>{
+
+postsContainer.innerHTML += `
+
+<div class="card">
+<h2>${post.title}</h2>
+<p>${post.content}</p>
+<button onclick="openPost(${index})">Open Article</button>
+</div>
+
+`;
+
+});
+
+}
+
+loadPosts();
+
+function openPost(index){
+
+hideAllPages();
+
+document.getElementById('fullPost').style.display='block';
+
+document.getElementById('fullTitle').innerText = posts[index].title;
+
+document.getElementById('fullContent').innerText = posts[index].content;
+
+window.scrollTo(0,0);
+
+}
+
+function hideAllPages(){
+
+document.getElementById('homePage').style.display='none';
+document.getElementById('about').style.display='none';
+document.getElementById('contact').style.display='none';
+document.getElementById('fullPost').style.display='none';
+document.getElementById('toolsPage').style.display='none';
+document.getElementById('aiToolsSection').style.display='none';
+document.querySelector('.hero').style.display='none';
+document.getElementById("gamesPage").style.display = "none";
+document.getElementById('aiGeneratorPage').style.display='none';
+document.getElementById('moviesPage').style.display='none';
+document.getElementById('quizPage').style.display='none';
+document.getElementById('jobsPage').style.display='none';
+document.getElementById('mobilesPage').style.display='none';
+
+
+
+
+
+
+
+}
+function goHome(){
+
+hideAllPages();
+
+document.querySelector('.hero').style.display='block';
+document.getElementById('homePage').style.display='block';
+
+window.scrollTo(0,0);
+
+}
+
+function showPage(page){
+
+hideAllPages();
+
+document.getElementById(page).style.display='block';
+
+window.scrollTo(0,0);
+
+}
+
+function showToolsPage(){
+
+hideAllPages();
+
+document.getElementById('toolsPage').style.display='block';
+
+window.scrollTo(0,0);
+
+}
+
+function showExtraTools(){
+
+hideAllPages();
+
+document.getElementById('extraToolsPage').style.display='block';
+
+window.scrollTo(0,0);
+
+}
+function showAITools(){
+
+hideAllPages();
+
+document.getElementById('aiToolsSection').style.display='block';
+
+window.scrollTo(0,0);
+
+}
+
+function searchPosts(){
+
+let input = document.getElementById('search').value.toLowerCase();
+
+let cards = document.querySelectorAll('#posts .card');
+
+cards.forEach(card=>{
+
+let text = card.innerText.toLowerCase();
+
+card.style.display = text.includes(input) ? 'block' : 'none';
+
+});
+
+}
+
+function calculateBMI(){
+
+let weight = document.getElementById('weight').value;
+let height = document.getElementById('height').value / 100;
+
+if(weight && height){
+
+let bmi = (weight / (height * height)).toFixed(1);
+
+document.getElementById('bmiResult').innerText =
+`Your BMI is ${bmi}`;
+
+}
+
+}
+
+function calculateAge(){
+
+let birthDate = new Date(document.getElementById('birthDate').value);
+let today = new Date();
+
+let age = today.getFullYear() - birthDate.getFullYear();
+
+let month = today.getMonth() - birthDate.getMonth();
+
+if(month < 0 || (month === 0 && today.getDate() < birthDate.getDate())){
+age--;
+}
+
+document.getElementById('ageResult').innerText =
+`Your age is ${age} years`;
+
+}
+
+function generatePassword(){
+
+let chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789@#$%';
+
+let password = '';
+
+for(let i=0;i<12;i++){
+password += chars.charAt(Math.floor(Math.random()*chars.length));
+}
+
+document.getElementById('passwordResult').innerText = password;
+
+}
+
+function countWords(){
+
+let text = document.getElementById('wordInput').value;
+
+let words = text.trim().split(/\s+/).filter(word => word.length > 0).length;
+
+let chars = text.length;
+
+document.getElementById('wordResult').innerText =
+`Words: ${words} | Characters: ${chars}`;
+
+}
+
+function generateQR(){
+
+let text = document.getElementById('qrText').value;
+
+if(text){
+
+document.getElementById('qrImage').src =
+`https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=${text}`;
+
+document.getElementById('qrImage').style.display='block';
+
+}
+
+}
+
+function checkTypingSpeed(){
+
+let text = document.getElementById('typingInput').value;
+
+let words = text.trim().split(/\s+/).length;
+
+document.getElementById('typingResult').innerText =
+`Estimated typing speed: ${words} WPM`;
+
+}
+
+function convertCurrency(){
+
+let usd = document.getElementById('usdAmount').value;
+
+let pkr = usd * 280;
+
+document.getElementById('currencyResult').innerText =
+`${usd} USD = ${pkr} PKR`;
+
+}
+function goHome(){
+
+// HOME SHOW
+document.getElementById("homePage").style.display = "block";
+
+
+// HERO SHOW
+document.querySelector(".hero").style.display = "block";
+
+
+// HIDE AI TOOLS
+document.getElementById("aiToolsSection").style.display = "none";
+
+
+// HIDE FREE TOOLS
+document.getElementById("toolsPage").style.display = "none";
+
+
+// HIDE EXTRA TOOLS
+document.getElementById("extraToolsPage").style.display = "none";
+
+
+// HIDE FULL POST
+document.getElementById("fullPost").style.display = "none";
+
+
+// HIDE ABOUT & CONTACT
+document.querySelectorAll(".page").forEach(p=>{
+p.classList.remove("active");
+});
+
+}
+function showGamesPage(){
+
+hideAllPages();
+
+document.getElementById("gamesPage").style.display = "block";
+
+window.scrollTo(0,0);
+
+}
+function showAIGeneratorPage(){
+
+hideAllPages();
+
+document.getElementById("aiGeneratorPage").style.display = "block";
+
+window.scrollTo(0,0);
+
+}
+
+
+
+
+function generateStory(){
+
+let topic = document.getElementById("storyTopic").value;
+
+document.getElementById("storyResult").innerText =
+"Once upon a time, a young person discovered the secret of " + topic + " and changed the future forever.";
+
+}
+function showMoviesPage(){
+
+hideAllPages();
+
+document.getElementById('moviesPage').style.display='block';
+
+window.scrollTo(0,0);
+
+}
+function showQuizPage(){
+
+hideAllPages();
+
+document.getElementById('quizPage').style.display='block';
+
+window.scrollTo(0,0);
+
+}
+function showJobsPage(){
+
+hideAllPages();
+
+document.getElementById('jobsPage')
+.style.display='block';
+
+window.scrollTo(0,0);
+
+}
+
+function openJob(link){
+
+window.open(link,'_blank');
+
+}
+function showMobilesPage(){
+
+hideAllPages();
+
+document.getElementById('mobilesPage')
+.style.display='block';
+
+window.scrollTo(0,0);
+
+}
+
+function openMobileSite(link){
+
+window.open(link,'_blank');
+
+}
+</script>
+
+</body>
+</html>
